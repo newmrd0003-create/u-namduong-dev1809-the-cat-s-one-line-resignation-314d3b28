@@ -4,7 +4,8 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/newmrd0003-create/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 [![reward](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/newmrd0003-create/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 
-A one-line formal resignation from a house cat whose sunbeam was moved, treats were cut, and 6 a.m. performance review was mislabeled.
+Twenty words, three grievances, one very formal cat: the sunbeam
+moved, the treats shrank, and dawn duty got called yowling.
 
 ## Run
 
@@ -12,6 +13,7 @@ A one-line formal resignation from a house cat whose sunbeam was moved, treats w
 python3 main.py
 ```
 
-This writes a single line to `/output/entry.txt` (or to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` when that environment variable is set).
-Stdlib only, deterministic, no network.
+The program validates its word and character limits, then writes
+the resignation to `/output/entry.txt`, honouring
+`$MAKEFUN_OUTPUT_DIR` when that variable points elsewhere.
+Python standard library only; deterministic; no network calls.
